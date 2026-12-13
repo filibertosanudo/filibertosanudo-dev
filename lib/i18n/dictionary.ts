@@ -103,7 +103,18 @@ export type Dictionary = {
     intro: string;
     examplesLabel: string;
     andWord: string;
-    offers: { title: string; body: string; examples: { slug: string; name: string }[] }[];
+    offers: {
+      title: string;
+      body: string;
+      /** The starting price, as the owner reads it: "Desde $12,000 MXN". */
+      price: string;
+      /** How long it takes and what moves the price. */
+      priceDetail: string;
+      examples: { slug: string; name: string }[];
+    }[];
+    /** What every price includes and how it is paid, one line each. */
+    pricingTitle: string;
+    pricingNotes: string[];
     processTitle: string;
     steps: { title: string; body: string }[];
     cta: string;

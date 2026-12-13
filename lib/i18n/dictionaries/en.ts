@@ -159,6 +159,8 @@ const dictionary: Dictionary = {
       {
         title: "A website that brings you customers",
         body: "For real estate agencies, restaurants, clinics and local businesses. Fast on phones, easy to find on Google, and every inquiry reaching your WhatsApp or your dashboard with a name and a phone number.",
+        price: "From US$650",
+        priceDetail: "Ready in 2 to 3 weeks. With a quote calculator, online booking or a dashboard for your leads, from US$1,900 and 4 to 6 weeks.",
         examples: [
           { slug: "lindero", name: "Lindero" },
           { slug: "mediodia", name: "Mediodía" },
@@ -168,6 +170,8 @@ const dictionary: Dictionary = {
       {
         title: "A system to run your business",
         body: "Orders, appointments, work orders, payments or inventory: what you track today on paper, in spreadsheets and over WhatsApp, in one system your team uses from their phones.",
+        price: "From US$4,400",
+        priceDetail: "8 to 12 weeks, depending on how many modules you need. Paid in three parts as you see it working.",
         examples: [
           { slug: "marea", name: "Sobremesa" },
           { slug: "voltio", name: "Voltio" },
@@ -177,8 +181,18 @@ const dictionary: Dictionary = {
       {
         title: "Fix the website you already have",
         body: "If your site is slow, doesn't show up on Google or never gets messages, I review it, explain what's wrong in plain words and fix it.",
+        price: "Review: US$140",
+        priceDetail: "In 3 days you get what's wrong and what it costs to fix. If you hire me for the fix, the review is credited.",
         examples: [],
       },
+    ],
+    pricingTitle: "What every price includes",
+    pricingNotes: [
+      "A fixed price, in writing, before any work starts: it doesn't change halfway.",
+      "For a website, half to start and half once it's live; for a system, three payments.",
+      "The domain and the accounts are in your name, and the code is yours too.",
+      "A month of free adjustments after launch. After that, optional maintenance from US$110 a month.",
+      "Prices in US dollars; in Mexico, quoted in pesos plus VAT if you need an invoice.",
     ],
     processTitle: "How we work",
     steps: [

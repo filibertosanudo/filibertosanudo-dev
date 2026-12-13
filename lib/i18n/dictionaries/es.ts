@@ -159,6 +159,8 @@ const dictionary: Dictionary = {
       {
         title: "Un sitio que te trae clientes",
         body: "Para inmobiliarias, restaurantes, consultorios y negocios locales. Rápido en el celular, fácil de encontrar en Google y con cada contacto llegando a tu WhatsApp o a tu panel, con nombre y teléfono.",
+        price: "Desde $12,000 MXN",
+        priceDetail: "Listo en 2 a 3 semanas. Con cotizador, agenda en línea o panel para ver tus prospectos, desde $35,000 y de 4 a 6 semanas.",
         examples: [
           { slug: "lindero", name: "Lindero" },
           { slug: "mediodia", name: "Mediodía" },
@@ -168,6 +170,8 @@ const dictionary: Dictionary = {
       {
         title: "Un sistema para operar tu negocio",
         body: "Pedidos, citas, órdenes de trabajo, cobros o inventario: lo que hoy llevas en papel, Excel y WhatsApp, en un solo sistema que tu equipo usa desde el celular.",
+        price: "Desde $80,000 MXN",
+        priceDetail: "De 8 a 12 semanas, según cuántos módulos necesites. Se paga en tres partes conforme lo vas viendo funcionar.",
         examples: [
           { slug: "marea", name: "Sobremesa" },
           { slug: "voltio", name: "Voltio" },
@@ -177,8 +181,18 @@ const dictionary: Dictionary = {
       {
         title: "Mejorar el sitio que ya tienes",
         body: "Si tu sitio carga lento, no aparece en Google o no te llegan mensajes, lo reviso, te explico qué falla en palabras claras y lo arreglo.",
+        price: "Revisión: $2,500 MXN",
+        priceDetail: "Te entrego en 3 días qué falla y cuánto cuesta arreglarlo. Si me encargas el arreglo, la revisión se descuenta.",
         examples: [],
       },
+    ],
+    pricingTitle: "Lo que va en cada precio",
+    pricingNotes: [
+      "Precio cerrado y por escrito antes de empezar: no cambia a mitad del proyecto.",
+      "En un sitio pagas la mitad para empezar y la otra mitad ya publicado; un sistema, en tres partes.",
+      "El dominio y la cuenta quedan a tu nombre; el código también es tuyo.",
+      "Un mes de ajustes sin costo después de publicar. Después, mantenimiento opcional desde $2,000 al mes.",
+      "Precios en pesos mexicanos, más IVA si necesitas factura.",
     ],
     processTitle: "Cómo trabajamos",
     steps: [

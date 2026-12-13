@@ -31,6 +31,10 @@ export default function Services({ dict, lang }: { dict: Dictionary; lang: Local
               </span>
               <h3 className="mt-3 text-xl font-semibold leading-[1.3] tracking-[-0.01em] text-ink">{offer.title}</h3>
               <p className="mt-3 text-[15px] leading-[1.6] text-ink-muted text-pretty">{offer.body}</p>
+              <div className="mt-5 border-t border-ash pt-4">
+                <p className="text-[20px] font-semibold tracking-[-0.01em] text-ink">{offer.price}</p>
+                <p className="mt-1 text-[14px] leading-[1.55] text-ink-muted text-pretty">{offer.priceDetail}</p>
+              </div>
               {offer.examples.length > 0 && (
                 <p className="mt-auto pt-5 text-[14px] text-ink-muted">
                   {s.examplesLabel}{" "}
@@ -50,6 +54,20 @@ export default function Services({ dict, lang }: { dict: Dictionary; lang: Local
             </li>
           ))}
         </ul>
+
+        <div className="mt-8 rounded-[14px] border border-cream-border bg-cream p-6 sm:p-7">
+          <h3 className="text-[17px] font-semibold text-ink">{s.pricingTitle}</h3>
+          <ul className="mt-4 grid grid-cols-1 gap-x-8 gap-y-3 md:grid-cols-2">
+            {s.pricingNotes.map((note) => (
+              <li key={note} className="flex gap-3 text-[15px] leading-[1.55] text-ink text-pretty">
+                <svg viewBox="0 0 16 16" className="mt-[5px] size-4 shrink-0 text-navy" aria-hidden="true">
+                  <path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+                {note}
+              </li>
+            ))}
+          </ul>
+        </div>
 
         <h3 className="mt-16 font-mono text-xs font-semibold uppercase tracking-[0.05em] text-ink">
           {s.processTitle}
