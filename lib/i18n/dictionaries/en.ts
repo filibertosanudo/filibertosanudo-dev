@@ -66,6 +66,23 @@ const dictionary: Dictionary = {
     },
     {
       index: "03",
+      name: "Lindero — real estate website",
+      problem:
+        "Listing portals show photos, price and bedrooms, but not what actually decides a purchase in Hermosillo: where the sun hits, how much the summer electricity bill comes to and what the monthly payment is.",
+      decisions:
+        "Next.js 16 with Cache Components: the whole inventory is prerendered and loads instantly; sun exposure comes from the sun's real position for each façade; custom price clustering on the map; page transitions with View Transitions; accessibility checked with axe.",
+      result:
+        "A one-sentence search, map, saved homes, comparison, neighborhood pages, a home-value estimator for sellers and listings that answer what buyers ask before visiting.",
+      stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Leaflet"],
+      featured: {
+        slug: "lindero",
+        tagline: "Shown through Lindero, a fictional real estate agency in Hermosillo.",
+        imageAlt: "Lindero's home page: the one-sentence search, “I'm looking for a house for sale in any neighborhood, any price”, beside a house with a pool.",
+        tryIt: "Open a house, move the clock to see which façade gets the afternoon sun and check its July electricity bill.",
+      },
+    },
+    {
+      index: "04",
       name: "Point-of-Sale System (Telecom)",
       problem: "Manage inventory, customers, and sales without relying on manual processes.",
       decisions:
@@ -74,7 +91,7 @@ const dictionary: Dictionary = {
       stack: ["PHP", "MySQL", "Bootstrap"],
     },
     {
-      index: "04",
+      index: "05",
       name: "Real Estate Management System",
       problem: "Centralize clients, properties, appointments, and sales without manual scheduling.",
       decisions:
@@ -83,7 +100,7 @@ const dictionary: Dictionary = {
       stack: ["PHP", "HTML", "MySQL"],
     },
     {
-      index: "05",
+      index: "06",
       name: "Custom Curtain Quoting Tool",
       problem: "Manual quotes that were slow and error-prone, with many variables per product.",
       decisions:
@@ -213,6 +230,76 @@ const dictionary: Dictionary = {
         "A history the database refuses to rewrite, even for the table's owner.",
         "Email notices that are never lost or sent twice (transactional outbox).",
         "A test walks every server action and fails if one doesn't check its caller first.",
+      ],
+    },
+    lindero: {
+      kicker: "Case study · Real estate",
+      title: "Lindero, a real estate website that answers what buyers ask",
+      summary:
+        "Search, map, listings, comparison and a home-value estimator for a real estate agency. Shown through Lindero, a fictional agency in Hermosillo; each client gets its own brand, city and inventory.",
+      facts: [
+        { label: "For", value: "Real estate agencies and independent agents" },
+        { label: "My role", value: "Design, development and deployment" },
+        { label: "Quality", value: "Lighthouse 100 for accessibility and SEO, no axe errors" },
+        { label: "Stack", value: "Next.js 16, React 19, Tailwind CSS 4, Leaflet" },
+      ],
+      sections: [
+        {
+          heading: "The problem",
+          body: [
+            "On a listings portal every house looks the same: photos, price and bedrooms. In Hermosillo what decides a purchase is something else: whether the façade faces west, what the July electricity bill comes to and what the monthly payment is. Buyers ask over WhatsApp again and again, and agents answer from memory.",
+          ],
+        },
+        {
+          heading: "Search the way people talk",
+          body: [
+            "The search is a sentence to complete: “I'm looking for a house for sale in Pitic, up to 5 million”. Each part is a menu and the sentence goes straight to the results.",
+          ],
+          image: { file: "inicio.jpg", alt: "Lindero's home page with the one-sentence search beside a house with a pool.", caption: "The home page: the search is the first sentence." },
+        },
+        {
+          heading: "Filters that stay put",
+          body: [
+            "Bedrooms, bathrooms and extras such as a pool or solar panels, as a list or on a map. Every filter lives in the page address, so a search can be shared over WhatsApp as is.",
+          ],
+          image: { file: "buscador.jpg", alt: "Houses for sale with bedroom, bathroom and extras filters.", caption: "Nine houses for sale, with their filters." },
+        },
+        {
+          heading: "Where the sun hits",
+          body: [
+            "Each house shows its lot from above and the sun's path in June, March or December. Moving the clock marks the walls in direct sun, computed from the sun's real position in Hermosillo.",
+          ],
+          image: { file: "sol.jpg", alt: "Top view of the lot with the sun's path and the clock at 5:30 p.m.", caption: "A June afternoon at a north-facing house." },
+        },
+        {
+          heading: "The summer electricity bill",
+          body: [
+            "The July bill, estimated with the CFE tariff from the size of the house, the sun on its façades, the thermostat, the pool and the solar panels. It compares the same house facing another way, so buyers see in pesos what a north-facing façade is worth.",
+          ],
+          image: { file: "luz.jpg", alt: "July electricity bill estimate with consumption broken down in kWh.", caption: "The July bill, with and without solar panels." },
+        },
+        {
+          heading: "Built for the phone",
+          body: [
+            "Most visitors arrive from a WhatsApp link. Photos swipe and open full screen, the card's photo morphs into the listing's when it opens, and the header hides while you read.",
+          ],
+          image: { file: "ficha-celular.jpg", alt: "A house listing on a phone with the photo gallery, the price and the WhatsApp button.", caption: "A listing on the phone.", phone: true },
+        },
+        {
+          heading: "For sellers",
+          body: [
+            "“What's your house worth?” gives a range on the spot from neighborhood prices, adjusted for size, age and condition, and ends in a WhatsApp message with the details filled in: a lead from someone who wants to sell.",
+          ],
+          image: { file: "valuador.jpg", alt: "Estimator with the sentence “I have a 200 m² house in Pitic” and a price range.", caption: "The estimator for sellers." },
+        },
+      ],
+      engineeringTitle: "What is underneath",
+      engineering: [
+        "The whole inventory is prerendered with Next.js 16 Cache Components: each listing loads as a static page and its share image is generated at build time.",
+        "Sun exposure from solar formulas (declination and the equation of time) for Hermosillo's latitude; the same model feeds the electricity bill.",
+        "Custom price clustering on the map: it groups labels that overlap on screen, not by distance, so a price is never hidden.",
+        "The photo moves from card to listing with React 19 View Transitions, with no motion for anyone who asks their system for less.",
+        "Accessibility checked with axe on phone and desktop on every page, including the error page.",
       ],
     },
   },

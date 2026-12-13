@@ -20,4 +20,9 @@ export const projectLinks: Record<string, ProjectLinks> = {
     image: "/projects/voltio.jpg",
     codeUrl: "https://github.com/filibertosanudo/voltio",
   },
+  lindero: {
+    image: "/projects/lindero.jpg",
+    codeUrl: "https://github.com/filibertosanudo/inmobilaria",
+    demoUrl: "https://inmobilaria-six.vercel.app",
+  },
 };
