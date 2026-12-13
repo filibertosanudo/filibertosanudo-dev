@@ -28,6 +28,7 @@ export default async function Home({
     url: `https://${profile.handle}/${lang}`,
     description: dict.meta.description,
     areaServed: "Latin America",
+    telephone: `+${profile.whatsapp}`,
     founder: {
       "@type": "Person",
       name: profile.name,

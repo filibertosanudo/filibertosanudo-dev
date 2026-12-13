@@ -138,6 +138,13 @@ export type Dictionary = {
       messagePlaceholder: string;
       needLabel: string;
       needs: string[];
+      whatsappLabel: string;
+      /** Under the WhatsApp button; {phone} is replaced with the number. */
+      whatsappNote: string;
+      whatsappGreeting: string;
+      /** {need} is replaced with the chosen option, in lowercase. */
+      whatsappWithNeed: string;
+      emailDivider: string;
       submitLabel: string;
       sendingLabel: string;
       successMessage: string;

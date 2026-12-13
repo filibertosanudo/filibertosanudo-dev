@@ -19,7 +19,7 @@ export default function Contact({ dict }: { dict: Dictionary }) {
           {contactSection.subtitle}
         </p>
 
-        <ContactForm form={contactSection.form} />
+        <ContactForm form={contactSection.form} whatsapp={profile.whatsapp} phoneDisplay={profile.phoneDisplay} />
 
         <div className="mt-11 flex flex-wrap items-center justify-between gap-4 border-t border-cream-border pt-7">
           <a
