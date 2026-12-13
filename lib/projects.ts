@@ -28,5 +28,6 @@ export const projectLinks: Record<string, ProjectLinks> = {
   mediodia: {
     image: "/projects/mediodia.jpg",
     codeUrl: "https://github.com/filibertosanudo/mediodia",
+    demoUrl: "https://mediodia-beta.vercel.app",
   },
 };
