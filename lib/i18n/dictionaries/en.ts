@@ -72,13 +72,13 @@ const dictionary: Dictionary = {
       decisions:
         "Next.js 16 with Cache Components: the whole inventory is prerendered and loads instantly; sun exposure comes from the sun's real position for each façade; custom price clustering on the map; page transitions with View Transitions; accessibility checked with axe.",
       result:
-        "A one-sentence search, map, saved homes, comparison, neighborhood pages, a home-value estimator for sellers and listings that answer what buyers ask before visiting.",
+        "A one-sentence search, listings that answer what buyers ask, a home-value estimator for sellers and an agents' panel where every visit booked on the site arrives as a lead.",
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Leaflet"],
       featured: {
         slug: "lindero",
         tagline: "Shown through Lindero, a fictional real estate agency in Hermosillo.",
         imageAlt: "Lindero's home page: the one-sentence search, “I'm looking for a house for sale in any neighborhood, any price”, beside a house with a pool.",
-        tryIt: "Open a house, move the clock to see which façade gets the afternoon sun and check its July electricity bill.",
+        tryIt: "Book a visit to any house under your name and watch yourself arrive in the agents' panel, with your visit on the calendar.",
       },
     },
     {
@@ -292,6 +292,14 @@ const dictionary: Dictionary = {
           ],
           image: { file: "valuador.jpg", alt: "Estimator with the sentence “I have a 200 m² house in Pitic” and a price range.", caption: "The estimator for sellers." },
         },
+        {
+          heading: "What the agency sees",
+          body: [
+            "Every visit booked and every use of the estimator enters the panel as a lead, with a name, a WhatsApp number and the house they want, assigned to the agent with the fewest open leads. Agents move it through stages, leave notes, confirm visits and see which follow-ups are overdue.",
+            "What changes in the panel shows on the site: a house put on hold or given a new price carries its notice on the listing and in search.",
+          ],
+          image: { file: "panel.jpg", alt: "Agents' panel with leads in columns: new, contacted, visit and offer.", caption: "Leads by stage, in the agents' panel." },
+        },
       ],
       engineeringTitle: "What is underneath",
       engineering: [
@@ -299,7 +307,8 @@ const dictionary: Dictionary = {
         "Sun exposure from solar formulas (declination and the equation of time) for Hermosillo's latitude; the same model feeds the electricity bill.",
         "Custom price clustering on the map: it groups labels that overlap on screen, not by distance, so a price is never hidden.",
         "The photo moves from card to listing with React 19 View Transitions, with no motion for anyone who asks their system for less.",
-        "Accessibility checked with axe on phone and desktop on every page, including the error page.",
+        "Accessibility checked with axe on phone and desktop on every page, the panel included.",
+        "In the demo, the panel stores data in each visitor's browser: everyone tries their own copy without breaking anyone else's.",
       ],
     },
   },

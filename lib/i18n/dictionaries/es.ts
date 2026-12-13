@@ -72,13 +72,13 @@ const dictionary: Dictionary = {
       decisions:
         "Next.js 16 con Cache Components: todo el inventario se prerenderiza y carga al instante; el asoleamiento sale de la posición real del sol para cada fachada; mapa con agrupación de precios hecha a la medida; transiciones entre páginas con View Transitions; accesibilidad revisada con axe.",
       result:
-        "Buscador en una frase, mapa, guardadas, comparador, páginas por colonia, valuador para quien vende y fichas que responden lo que el comprador pregunta antes de ir a verla.",
+        "Buscador en una frase, fichas que responden lo que el comprador pregunta, valuador para quien vende y un panel de asesores donde cada visita agendada en el sitio llega como prospecto.",
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Leaflet"],
       featured: {
         slug: "lindero",
         tagline: "Se muestra con Lindero, una inmobiliaria ficticia de Hermosillo.",
         imageAlt: "Portada de Lindero: el buscador en una frase, «Busco una casa en venta en cualquier colonia, sin límite de precio», junto a una casa con alberca.",
-        tryIt: "Abre una casa, mueve la hora para ver qué fachada recibe el sol de la tarde y compara su recibo de luz de julio.",
+        tryIt: "Agenda una visita en cualquier casa con tu nombre y mírate llegar al panel de asesores, con tu visita en la agenda.",
       },
     },
     {
@@ -294,6 +294,14 @@ const dictionary: Dictionary = {
           ],
           image: { file: "valuador.jpg", alt: "Valuador con la frase «Tengo una casa en Pitic de 200 m² construidos» y un rango de precio.", caption: "El valuador para quien vende." },
         },
+        {
+          heading: "Lo que ve la inmobiliaria",
+          body: [
+            "Cada visita agendada y cada uso del valuador entra al panel como prospecto, con su nombre, su WhatsApp y la casa que le interesa, asignado al asesor con menos pendientes. El asesor lo mueve por etapas, deja notas, confirma visitas y ve qué seguimientos se le vencen.",
+            "Lo que cambia en el panel se ve en el sitio: una casa apartada o con precio nuevo lleva su aviso en la ficha y en el buscador.",
+          ],
+          image: { file: "panel.jpg", alt: "Panel de asesores con los prospectos en columnas: nuevo, contactado, visita y oferta.", caption: "Los prospectos por etapa, en el panel de asesores." },
+        },
       ],
       engineeringTitle: "Lo que hay debajo",
       engineering: [
@@ -301,7 +309,8 @@ const dictionary: Dictionary = {
         "Asoleamiento con fórmulas solares (declinación y ecuación del tiempo) para la latitud de Hermosillo; el mismo cálculo alimenta el recibo de luz.",
         "Agrupación de precios en el mapa hecha a la medida: junta las etiquetas que se enciman en pantalla, no por distancia, así nunca se tapa un precio.",
         "La foto pasa de la tarjeta a la ficha con View Transitions de React 19, sin movimiento para quien lo pide en su sistema.",
-        "Accesibilidad revisada con axe en celular y escritorio en cada página, incluida la de error.",
+        "Accesibilidad revisada con axe en celular y escritorio en cada página, incluido el panel.",
+        "En la demo, el panel guarda en el navegador de cada visitante: cada quien prueba su propia copia sin romper la de nadie.",
       ],
     },
   },
