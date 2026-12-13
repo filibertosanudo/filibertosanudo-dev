@@ -491,7 +491,7 @@ const dictionary: Dictionary = {
         {
           heading: "The date comes first",
           body: [
-            "The home page is a year-long calendar with the free dates lit up, like the bulbs on a string of lights. If the date is taken, the site suggests the nearest free ones instead of just saying no.",
+            "The site opens with a photo of a night at the venue and how many Saturdays are still free in the next three months, with two paths: see dates and prices, or book a tour. Right below is a year-long calendar with the free dates lit up, like the bulbs on a string of lights. If the date is taken, the site suggests the nearest free ones instead of just saying no.",
             "For each day it says when the sun sets, the best time for the ceremony and how cool the night will be, and in the hot months it recommends the air-conditioned hall.",
           ],
           image: { file: "fecha.jpg", alt: "February calendar with a booked Saturday selected and, on the left, the nearest free dates: Friday the 5th, Sunday the 7th and Saturday the 13th.", caption: "A booked Saturday and the free dates around it." },
@@ -513,9 +513,9 @@ const dictionary: Dictionary = {
         {
           heading: "Made for the phone",
           body: [
-            "The calendar is easy to tap with a thumb, and further down a bar keeps the date, the total and the button to book a tour. The tour is requested over WhatsApp with the quote already written, and the date is held for three days with nothing to pay.",
+            "Checked at 320, 360, 390 and 430 px wide, with nothing spilling off the screen. The calendar is easy to tap with a thumb, and further down a bar keeps the date, the total and the button to book a tour. The tour is requested over WhatsApp with the quote already written, and the date is held for three days with nothing to pay. Anyone not ready to book yet gets their quote over WhatsApp, knows they'll hear back within 15 minutes, and shows up in the panel as a lead who got a quote.",
           ],
-          image: { file: "celular.jpg", alt: "Quinta Tamarindo on a phone: the home page question and February's calendar with Saturday the 13th lit up.", caption: "The calendar on a phone.", phone: true },
+          image: { file: "celular.jpg", alt: "Quinta Tamarindo on a phone: the cover photo, the Saturdays still free and the buttons to see dates and book a tour.", caption: "The cover on a phone.", phone: true },
         },
         {
           heading: "What the owner sees",

@@ -32,6 +32,7 @@ export const projectLinks: Record<string, ProjectLinks> = {
   },
   quinta: {
     image: "/projects/quinta.jpg",
+    demoUrl: "https://quinta-tamarindo.vercel.app",
     codeUrl: "https://github.com/filibertosanudo/quinta-tamarindo",
   },
 };

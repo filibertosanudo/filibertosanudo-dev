@@ -493,7 +493,7 @@ const dictionary: Dictionary = {
         {
           heading: "La fecha primero",
           body: [
-            "El inicio es un calendario de un año con las fechas libres encendidas, como los focos de una guirnalda. Si la fecha ya está ocupada, el sitio propone las libres más cercanas en lugar de solo decir que no.",
+            "El sitio abre con la foto de una noche en la quinta y cuántos sábados quedan libres en los próximos tres meses, con dos caminos: ver fechas y precios o agendar el recorrido. Justo abajo está un calendario de un año con las fechas libres encendidas, como los focos de una guirnalda. Si la fecha ya está ocupada, el sitio propone las libres más cercanas en lugar de solo decir que no.",
             "Para cada día dice a qué hora se mete el sol, a qué hora conviene la ceremonia y qué tan fresca será la noche, y en los meses de calor recomienda el salón con clima.",
           ],
           image: { file: "fecha.jpg", alt: "Calendario de febrero con un sábado ocupado elegido y, a la izquierda, las fechas libres más cercanas: viernes 5, domingo 7 y sábado 13.", caption: "Un sábado ocupado y las fechas libres de alrededor." },
@@ -515,9 +515,9 @@ const dictionary: Dictionary = {
         {
           heading: "Hecho para el celular",
           body: [
-            "El calendario se toca con el pulgar, y al bajar queda una barra con la fecha, el total y el botón para agendar el recorrido. El recorrido se pide por WhatsApp con la cotización ya escrita, y la fecha queda en espera tres días sin pagar nada.",
+            "Revisado a 320, 360, 390 y 430 px de ancho, sin nada que se salga de la pantalla. El calendario se toca con el pulgar, y al bajar queda una barra con la fecha, el total y el botón para agendar el recorrido. El recorrido se pide por WhatsApp con la cotización ya escrita, y la fecha queda en espera tres días sin pagar nada. Quien todavía no quiere agendar recibe su cotización por WhatsApp, sabe que le contestan en menos de 15 minutos y llega al panel como cliente que cotizó.",
           ],
-          image: { file: "celular.jpg", alt: "Quinta Tamarindo en el celular: la pregunta del inicio y el calendario de febrero con el sábado 13 encendido.", caption: "El calendario en el celular.", phone: true },
+          image: { file: "celular.jpg", alt: "Quinta Tamarindo en el celular: la foto de la portada, los sábados libres que quedan y los botones para ver fechas y agendar recorrido.", caption: "La portada en el celular.", phone: true },
         },
         {
           heading: "Lo que ve el dueño",
