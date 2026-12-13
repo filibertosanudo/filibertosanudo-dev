@@ -9,25 +9,25 @@ const dictionary: Dictionary = {
   hero: {
     eyebrow: "Desarrollador Full-Stack · Freelance & Product",
     valueProp:
-      "Construyo productos web rápidos, confiables y sin deuda técnica — para negocios que necesitan vender más y equipos que necesitan lanzar antes.",
+      "Hago sitios y sistemas que le consiguen clientes a tu negocio: cotizan, agendan y te mandan cada contacto a WhatsApp. Pruébalos antes de hablar conmigo.",
     ctaLabel: "Trabajemos juntos",
     viewProjectsLabel: "Ver proyectos",
     statusAvailable: "Disponible para proyectos",
     statusBusy: "Agenda completa",
     location: "Basado en LATAM · Trabajo remoto",
     scrollCta: "Desplázate para conocer más",
+    industriesLabel: "Ya hay uno funcionando para",
   },
-  stack: ["React", "Next.js", "TypeScript", "NestJS", "PostgreSQL", "Node.js", "PHP", "Python"],
   projectsSection: {
     eyebrow: "01 · Proyectos",
     title: "Casos de estudio",
     problemLabel: "Problema",
-    decisionsLabel: "Decisiones técnicas",
     resultLabel: "Resultado",
     tryItLabel: "Qué probar",
     demoLabel: "Probar la demo",
     codeLabel: "Ver código",
     moreTitle: "Otros proyectos",
+    howBuiltLabel: "Cómo está hecho",
   },
   projects: [
     {
@@ -42,6 +42,7 @@ const dictionary: Dictionary = {
       stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Stripe", "Docker"],
       featured: {
         slug: "marea",
+        industry: "Restaurantes",
         tagline: "Se muestra con Marea, una marisquería ficticia de Mazatlán.",
         imageAlt: "Portada del sitio de Marea: una palapa frente al mar y el título «La pesca de esta mañana, en tu mesa al mediodía».",
         tryIt: "Escanea el QR de una mesa, pide desde el celular y mira el pedido llegar a la pantalla de cocina.",
@@ -59,6 +60,7 @@ const dictionary: Dictionary = {
       stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Docker"],
       featured: {
         slug: "voltio",
+        industry: "Talleres de reparación",
         tagline: "Se muestra con Voltio, un taller ficticio de Guadalajara.",
         imageAlt: "Portada del sitio de Voltio: un celular muestra una cotización aprobada junto al título «Tu equipo en buenas manos».",
         tryIt: "Abre una orden como cliente, aprueba la cotización desde tu celular y mira el cambio en el panel del taller.",
@@ -76,6 +78,7 @@ const dictionary: Dictionary = {
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Leaflet"],
       featured: {
         slug: "lindero",
+        industry: "Inmobiliarias",
         tagline: "Se muestra con Lindero, una inmobiliaria ficticia de Hermosillo.",
         imageAlt: "Portada de Lindero: el buscador en una frase, «Busco una casa en venta en cualquier colonia, sin límite de precio», junto a una casa con alberca.",
         tryIt: "Agenda una visita en cualquier casa con tu nombre y mírate llegar al panel de asesores, con tu visita en la agenda.",
@@ -93,6 +96,7 @@ const dictionary: Dictionary = {
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
       featured: {
         slug: "mediodia",
+        industry: "Paneles solares",
         tagline: "Se muestra con Mediodía, un instalador ficticio de Hermosillo.",
         imageAlt: "Portada de Mediodía: la pregunta «¿Cuánto pagaste de luz en julio y agosto?» con $8,400 escritos en grande y los recibos de un año, hoy y con paneles.",
         tryIt: "Escribe lo que pagaste de luz en verano, mueve la cantidad de paneles y agenda una visita: tu solicitud aparece en el panel del instalador.",
@@ -110,8 +114,9 @@ const dictionary: Dictionary = {
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
       featured: {
         slug: "quinta",
+        industry: "Quintas y salones de eventos",
         tagline: "Se muestra con Quinta Tamarindo, una quinta ficticia de Culiacán.",
-        imageAlt: "Portada de Quinta Tamarindo: la pregunta «¿Qué fecha tienes en mente?» junto a un calendario con las fechas libres encendidas en amarillo, bajo una guirnalda de focos.",
+        imageAlt: "Portada de Quinta Tamarindo: un brindis bajo una guirnalda de focos, el título «Bodas y XV años bajo los tamarindos» y los sábados libres que quedan.",
         tryIt: "Elige un sábado libre, cotiza tu evento y agenda un recorrido: la fecha queda en espera en el calendario y tu solicitud llega al panel de la quinta.",
       },
     },

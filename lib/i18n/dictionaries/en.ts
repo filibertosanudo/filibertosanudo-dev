@@ -9,25 +9,25 @@ const dictionary: Dictionary = {
   hero: {
     eyebrow: "Full-Stack Developer · Freelance & Product",
     valueProp:
-      "I build web products that are fast, reliable, and free of technical debt — for businesses that need to sell more and teams that need to ship sooner.",
+      "I build websites and systems that win customers for your business: they quote, book and send every lead to your WhatsApp. Try them before you talk to me.",
     ctaLabel: "Let's work together",
     viewProjectsLabel: "View projects",
     statusAvailable: "Available for projects",
     statusBusy: "Fully booked",
     location: "Based in LATAM · Remote work",
     scrollCta: "Scroll to learn more",
+    industriesLabel: "Already running for",
   },
-  stack: ["React", "Next.js", "TypeScript", "NestJS", "PostgreSQL", "Node.js", "PHP", "Python"],
   projectsSection: {
     eyebrow: "01 · Projects",
     title: "Case studies",
     problemLabel: "Problem",
-    decisionsLabel: "Technical decisions",
     resultLabel: "Result",
     tryItLabel: "What to try",
     demoLabel: "Try the demo",
     codeLabel: "View code",
     moreTitle: "Other projects",
+    howBuiltLabel: "How it's built",
   },
   projects: [
     {
@@ -42,6 +42,7 @@ const dictionary: Dictionary = {
       stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Stripe", "Docker"],
       featured: {
         slug: "marea",
+        industry: "Restaurants",
         tagline: "Shown through Marea, a fictional seafood restaurant in Mazatlán.",
         imageAlt: "Marea's website: a palapa facing the sea beside the headline “This morning's catch, on your table by noon”.",
         tryIt: "Scan a table's QR code, order from your phone and watch the order reach the kitchen screen.",
@@ -59,6 +60,7 @@ const dictionary: Dictionary = {
       stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Docker"],
       featured: {
         slug: "voltio",
+        industry: "Repair shops",
         tagline: "Shown through Voltio, a fictional repair shop in Guadalajara.",
         imageAlt: "Voltio's website: a phone shows an approved quote beside the headline “Your device in good hands”.",
         tryIt: "Open an order as the customer, approve the quote from your phone and watch the shop's panel change.",
@@ -76,6 +78,7 @@ const dictionary: Dictionary = {
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Leaflet"],
       featured: {
         slug: "lindero",
+        industry: "Real estate agencies",
         tagline: "Shown through Lindero, a fictional real estate agency in Hermosillo.",
         imageAlt: "Lindero's home page: the one-sentence search, “I'm looking for a house for sale in any neighborhood, any price”, beside a house with a pool.",
         tryIt: "Book a visit to any house under your name and watch yourself arrive in the agents' panel, with your visit on the calendar.",
@@ -93,6 +96,7 @@ const dictionary: Dictionary = {
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
       featured: {
         slug: "mediodia",
+        industry: "Solar installers",
         tagline: "Shown through Mediodía, a fictional installer in Hermosillo.",
         imageAlt: "Mediodía's home page: the question “How much did you pay for electricity in July and August?” with $8,400 written large beside a year of bills, today and with panels.",
         tryIt: "Type what you paid for electricity in summer, change the number of panels and book a visit: your request shows up in the installer's panel.",
@@ -110,8 +114,9 @@ const dictionary: Dictionary = {
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
       featured: {
         slug: "quinta",
+        industry: "Event venues",
         tagline: "Shown through Quinta Tamarindo, a fictional venue in Culiacán.",
-        imageAlt: "Quinta Tamarindo's home page: the question “What date do you have in mind?” beside a calendar with the free dates lit in yellow, under a string of lights.",
+        imageAlt: "Quinta Tamarindo's cover: a toast under a string of lights, the title “Weddings and quinceañeras under the tamarind trees” and the Saturdays still free.",
         tryIt: "Pick a free Saturday, get a quote and book a tour: the date goes on hold in the calendar and your request lands in the venue's panel.",
       },
     },

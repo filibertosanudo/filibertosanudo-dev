@@ -18,6 +18,8 @@ export type ProjectEntry = {
     imageAlt: string;
     /** One line: what to do in the demo to see the point of it. */
     tryIt: string;
+    /** The kind of business it is for, as the owner would say it: "Restaurantes". */
+    industry: string;
   };
 };
 
@@ -79,18 +81,20 @@ export type Dictionary = {
     statusBusy: string;
     location: string;
     scrollCta: string;
+    /** Above the links to each kind of business a featured project is for. */
+    industriesLabel: string;
   };
-  stack: string[];
   projectsSection: {
     eyebrow: string;
     title: string;
     problemLabel: string;
-    decisionsLabel: string;
     resultLabel: string;
     tryItLabel: string;
     demoLabel: string;
     codeLabel: string;
     moreTitle: string;
+    /** Opens the technical decisions, folded so the business case reads first. */
+    howBuiltLabel: string;
   };
   projects: ProjectEntry[];
   servicesSection: {

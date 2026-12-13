@@ -4,7 +4,9 @@ import type { Dictionary } from "@/lib/i18n/dictionary";
 import { profile } from "@/lib/profile";
 
 export default function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
-  const { hero, stack } = dict;
+  const { hero, projects } = dict;
+  // The kinds of business a working demo already exists for: an owner finds theirs and jumps to it.
+  const industries = projects.flatMap((p) => (p.featured ? [p.featured] : []));
 
   return (
     <div id="inicio" className="min-h-screen flex flex-col px-6 sm:px-10 lg:px-16 pt-8 lg:pt-10 pb-8">
@@ -56,15 +58,20 @@ export default function Hero({ lang, dict }: { lang: Locale; dict: Dictionary })
           </a>
         </div>
 
-        <div className="mt-[46px] flex flex-wrap gap-2">
-          {stack.map((tech) => (
-            <span
-              key={tech}
-              className="rounded-md border border-ash bg-bg-subtle px-[11px] py-[6px] font-mono text-[12.5px] font-medium text-ink-muted"
-            >
-              {tech}
-            </span>
-          ))}
+        <div className="mt-[46px]">
+          <p className="mb-3 text-[15px] font-medium text-ink">{hero.industriesLabel}</p>
+          <ul className="flex flex-wrap gap-2">
+            {industries.map((f) => (
+              <li key={f.slug}>
+                <a
+                  href={`#proyecto-${f.slug}`}
+                  className="inline-flex min-h-10 items-center rounded-full border border-ash bg-white px-4 text-[15px] font-medium text-ink transition hover:border-navy hover:text-navy"
+                >
+                  {f.industry}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </main>
 
