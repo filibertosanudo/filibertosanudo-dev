@@ -93,6 +93,17 @@ export type Dictionary = {
     moreTitle: string;
   };
   projects: ProjectEntry[];
+  servicesSection: {
+    eyebrow: string;
+    title: string;
+    intro: string;
+    examplesLabel: string;
+    andWord: string;
+    offers: { title: string; body: string; examples: { slug: string; name: string }[] }[];
+    processTitle: string;
+    steps: { title: string; body: string }[];
+    cta: string;
+  };
   caseStudyLabels: {
     readCase: string;
     back: string;
@@ -125,6 +136,8 @@ export type Dictionary = {
       emailPlaceholder: string;
       messageLabel: string;
       messagePlaceholder: string;
+      needLabel: string;
+      needs: string[];
       submitLabel: string;
       sendingLabel: string;
       successMessage: string;

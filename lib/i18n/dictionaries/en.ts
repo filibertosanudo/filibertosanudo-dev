@@ -109,6 +109,57 @@ const dictionary: Dictionary = {
       stack: ["Laravel", "MySQL", "JavaScript", "Bootstrap"],
     },
   ],
+  servicesSection: {
+    eyebrow: "02 · Services",
+    title: "What I can build for your business",
+    intro:
+      "Each project above is a live demo of something I can build for you, with your brand, your data and the way you work.",
+    examplesLabel: "See it in",
+    andWord: "and",
+    offers: [
+      {
+        title: "A website that brings you customers",
+        body: "For real estate agencies, restaurants, clinics and local businesses. Fast on phones, easy to find on Google, and every inquiry reaching your WhatsApp or your dashboard with a name and a phone number.",
+        examples: [
+          { slug: "lindero", name: "Lindero" },
+          { slug: "marea", name: "Marea" },
+        ],
+      },
+      {
+        title: "A system to run your business",
+        body: "Orders, appointments, work orders, payments or inventory: what you track today on paper, in spreadsheets and over WhatsApp, in one system your team uses from their phones.",
+        examples: [
+          { slug: "marea", name: "Sobremesa" },
+          { slug: "voltio", name: "Voltio" },
+        ],
+      },
+      {
+        title: "Fix the website you already have",
+        body: "If your site is slow, doesn't show up on Google or never gets messages, I review it, explain what's wrong in plain words and fix it.",
+        examples: [],
+      },
+    ],
+    processTitle: "How we work",
+    steps: [
+      {
+        title: "We talk",
+        body: "A call about your business, your customers and what you need. Free, no strings attached.",
+      },
+      {
+        title: "A written proposal",
+        body: "What's included, what it costs and when it's ready, before any work starts.",
+      },
+      {
+        title: "Weekly progress",
+        body: "From the first week you see the site working at a link you can open on your phone.",
+      },
+      {
+        title: "Launch",
+        body: "We publish it on your domain and I show you how to use it and change what you need.",
+      },
+    ],
+    cta: "Tell me about your business",
+  },
   caseStudyLabels: {
     readCase: "Read the case study",
     back: "Back to projects",
@@ -313,7 +364,7 @@ const dictionary: Dictionary = {
     },
   },
   aboutSection: {
-    eyebrow: "02 · About me",
+    eyebrow: "03 · About me",
     paragraphs: [
       "I learn every technology by building with it — real projects, not just tutorials. That way I actually know when it's worth using and what trade-offs it brings.",
       "I pair that hands-on approach with real production experience, on a modern stack focused on business and product. I work remotely, based in LATAM.",
@@ -327,7 +378,7 @@ const dictionary: Dictionary = {
     { label: "Infrastructure", items: ["Docker", "AWS", "CI/CD", "Playwright"] },
   ],
   experienceSection: {
-    eyebrow: "03 · Work experience",
+    eyebrow: "04 · Work experience",
   },
   experience: [
     {
@@ -340,7 +391,7 @@ const dictionary: Dictionary = {
     },
   ],
   educationSection: {
-    eyebrow: "04 · Education",
+    eyebrow: "05 · Education",
   },
   education: [
     {
@@ -355,7 +406,7 @@ const dictionary: Dictionary = {
     },
   ],
   contactSection: {
-    eyebrow: "05 · Contact",
+    eyebrow: "06 · Contact",
     heading: "Shall we work together",
     headingMark: "?",
     subtitle: "Tell me about your project or open role — I usually reply within 24 hours.",
@@ -365,7 +416,9 @@ const dictionary: Dictionary = {
       emailLabel: "Email",
       emailPlaceholder: "you@email.com",
       messageLabel: "Message",
-      messagePlaceholder: "Tell me what you're working on…",
+      messagePlaceholder: "Tell me about your business and what you'd like to achieve…",
+      needLabel: "What do you need?",
+      needs: ["A website", "A system", "Fix my website", "A job opening", "Something else"],
       submitLabel: "Send message",
       sendingLabel: "Sending…",
       successMessage: "Thanks! Your message was sent — I'll get back to you soon.",

@@ -109,6 +109,57 @@ const dictionary: Dictionary = {
       stack: ["Laravel", "MySQL", "JavaScript", "Bootstrap"],
     },
   ],
+  servicesSection: {
+    eyebrow: "02 · Servicios",
+    title: "Qué puedo hacer por tu negocio",
+    intro:
+      "Cada proyecto de arriba es una demo viva de algo que puedo construir para ti, con tu marca, tus datos y tu forma de trabajar.",
+    examplesLabel: "Míralo en",
+    andWord: "y",
+    offers: [
+      {
+        title: "Un sitio que te trae clientes",
+        body: "Para inmobiliarias, restaurantes, consultorios y negocios locales. Rápido en el celular, fácil de encontrar en Google y con cada contacto llegando a tu WhatsApp o a tu panel, con nombre y teléfono.",
+        examples: [
+          { slug: "lindero", name: "Lindero" },
+          { slug: "marea", name: "Marea" },
+        ],
+      },
+      {
+        title: "Un sistema para operar tu negocio",
+        body: "Pedidos, citas, órdenes de trabajo, cobros o inventario: lo que hoy llevas en papel, Excel y WhatsApp, en un solo sistema que tu equipo usa desde el celular.",
+        examples: [
+          { slug: "marea", name: "Sobremesa" },
+          { slug: "voltio", name: "Voltio" },
+        ],
+      },
+      {
+        title: "Mejorar el sitio que ya tienes",
+        body: "Si tu sitio carga lento, no aparece en Google o no te llegan mensajes, lo reviso, te explico qué falla en palabras claras y lo arreglo.",
+        examples: [],
+      },
+    ],
+    processTitle: "Cómo trabajamos",
+    steps: [
+      {
+        title: "Platicamos",
+        body: "Una llamada sobre tu negocio, tus clientes y lo que necesitas. Sin costo y sin compromiso.",
+      },
+      {
+        title: "Propuesta por escrito",
+        body: "Qué incluye, cuánto cuesta y cuándo está listo, antes de empezar.",
+      },
+      {
+        title: "Avances cada semana",
+        body: "Desde la primera semana ves el sitio funcionando en un enlace que abres en tu celular.",
+      },
+      {
+        title: "Lanzamiento",
+        body: "Lo publicamos con tu dominio y te enseño a usarlo y a cambiar lo que necesites.",
+      },
+    ],
+    cta: "Cuéntame de tu negocio",
+  },
   caseStudyLabels: {
     readCase: "Ver caso completo",
     back: "Volver a proyectos",
@@ -315,7 +366,7 @@ const dictionary: Dictionary = {
     },
   },
   aboutSection: {
-    eyebrow: "02 · Sobre mí",
+    eyebrow: "03 · Sobre mí",
     paragraphs: [
       "Aprendo cada tecnología construyendo con ella — proyectos reales, no solo tutoriales. Así sé de verdad cuándo conviene usarla y qué trade-offs trae.",
       "Combino ese enfoque práctico con experiencia real en producción, en un stack moderno enfocado en negocios y producto. Trabajo remoto, con base en LATAM.",
@@ -329,7 +380,7 @@ const dictionary: Dictionary = {
     { label: "Infraestructura", items: ["Docker", "AWS", "CI/CD", "Playwright"] },
   ],
   experienceSection: {
-    eyebrow: "03 · Experiencia laboral",
+    eyebrow: "04 · Experiencia laboral",
   },
   experience: [
     {
@@ -342,7 +393,7 @@ const dictionary: Dictionary = {
     },
   ],
   educationSection: {
-    eyebrow: "04 · Formación",
+    eyebrow: "05 · Formación",
   },
   education: [
     {
@@ -357,7 +408,7 @@ const dictionary: Dictionary = {
     },
   ],
   contactSection: {
-    eyebrow: "05 · Contacto",
+    eyebrow: "06 · Contacto",
     heading: "¿Trabajamos juntos",
     headingMark: "?",
     subtitle:
@@ -368,7 +419,9 @@ const dictionary: Dictionary = {
       emailLabel: "Correo",
       emailPlaceholder: "tu@correo.com",
       messageLabel: "Mensaje",
-      messagePlaceholder: "Cuéntame en qué estás trabajando…",
+      messagePlaceholder: "Cuéntame de tu negocio y qué te gustaría lograr…",
+      needLabel: "¿Qué necesitas?",
+      needs: ["Un sitio web", "Un sistema", "Mejorar mi sitio", "Una vacante", "Otra cosa"],
       submitLabel: "Enviar mensaje",
       sendingLabel: "Enviando…",
       successMessage: "¡Gracias! Tu mensaje fue enviado — te responderé pronto.",

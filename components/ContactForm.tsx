@@ -22,6 +22,7 @@ function messageForErrorCode(code: unknown, errors: FormDict["errors"]): string 
 export default function ContactForm({ form }: { form: FormDict }) {
   const [status, setStatus] = useState<Status>("idle");
   const [errorMessage, setErrorMessage] = useState("");
+  const [need, setNeed] = useState("");
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -39,6 +40,7 @@ export default function ContactForm({ form }: { form: FormDict }) {
           name: data.get("name"),
           email: data.get("email"),
           message: data.get("message"),
+          need,
         }),
       });
 
@@ -49,6 +51,7 @@ export default function ContactForm({ form }: { form: FormDict }) {
 
       setStatus("success");
       el.reset();
+      setNeed("");
     } catch (err) {
       setStatus("error");
       setErrorMessage(err instanceof Error ? err.message : form.errors.generic);
@@ -57,6 +60,31 @@ export default function ContactForm({ form }: { form: FormDict }) {
 
   return (
     <form onSubmit={handleSubmit} className="mt-11 flex flex-col gap-[18px]">
+      <fieldset>
+        <legend className="mb-2 font-mono text-xs font-medium text-ink">{form.needLabel}</legend>
+        <div className="flex flex-wrap gap-2">
+          {form.needs.map((n) => (
+            <label key={n} className="cursor-pointer">
+              <input
+                type="radio"
+                name="need"
+                value={n}
+                checked={need === n}
+                onChange={() => setNeed(n)}
+                className="peer sr-only"
+              />
+              {/* The look comes from state, not :checked: Safari can skip repainting a hidden input's sibling. */}
+              <span
+                className={`block rounded-full border px-4 py-2 text-[15px] transition peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-navy ${
+                  need === n ? "border-navy bg-navy text-white" : "border-cream-border bg-white text-ink hover:border-ink"
+                }`}
+              >
+                {n}
+              </span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-[18px]">
         <label className="flex flex-col gap-2">
           <span className="font-mono text-xs font-medium text-ink">{form.nameLabel}</span>

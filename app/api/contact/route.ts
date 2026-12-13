@@ -9,6 +9,8 @@ export async function POST(request: Request) {
   const name = typeof body?.name === "string" ? body.name.trim() : "";
   const email = typeof body?.email === "string" ? body.email.trim() : "";
   const message = typeof body?.message === "string" ? body.message.trim() : "";
+  // What the visitor picked in the form: a short label, never trusted as more.
+  const need = typeof body?.need === "string" ? body.need.trim().slice(0, 40) : "";
 
   if (!name || !message || !EMAIL_RE.test(email)) {
     return NextResponse.json({ error: "validation" }, { status: 400 });
@@ -29,8 +31,8 @@ export async function POST(request: Request) {
     from: "Portafolio <onboarding@resend.dev>",
     to: CONTACT_EMAIL,
     replyTo: email,
-    subject: `Nuevo mensaje de ${name}`,
-    text: `${message}\n\n— ${name} (${email})`,
+    subject: `Nuevo mensaje de ${name}${need ? ` · ${need}` : ""}`,
+    text: `${need ? `Necesita: ${need}\n\n` : ""}${message}\n\n— ${name} (${email})`,
   });
 
   if (error) {

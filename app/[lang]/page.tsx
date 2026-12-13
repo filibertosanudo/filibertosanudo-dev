@@ -5,6 +5,7 @@ import Education from "@/components/Education";
 import Experience from "@/components/Experience";
 import Hero from "@/components/Hero";
 import Projects from "@/components/Projects";
+import Services from "@/components/Services";
 import { getDictionary, hasLocale } from "@/lib/i18n/dictionary";
 
 export default async function Home({
@@ -20,6 +21,7 @@ export default async function Home({
     <>
       <Hero lang={lang} dict={dict} />
       <Projects dict={dict} lang={lang} />
+      <Services dict={dict} lang={lang} />
       <About dict={dict} />
       <Experience dict={dict} />
       <Education dict={dict} />
