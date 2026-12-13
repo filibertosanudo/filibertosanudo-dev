@@ -7,7 +7,7 @@ export default function Hero({ lang, dict }: { lang: Locale; dict: Dictionary })
   const { hero, stack } = dict;
 
   return (
-    <div className="min-h-screen flex flex-col px-6 sm:px-10 lg:px-16 pt-8 lg:pt-10 pb-8">
+    <div id="inicio" className="min-h-screen flex flex-col px-6 sm:px-10 lg:px-16 pt-8 lg:pt-10 pb-8">
       <header className="flex flex-wrap items-center justify-between gap-3 shrink-0">
         <div className="flex items-center gap-3">
           <div className="flex h-[34px] w-[34px] items-center justify-center rounded-lg bg-navy text-[16px] font-bold tracking-[-0.5px] text-white">
