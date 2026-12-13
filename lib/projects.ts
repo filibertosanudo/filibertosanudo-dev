@@ -30,4 +30,8 @@ export const projectLinks: Record<string, ProjectLinks> = {
     codeUrl: "https://github.com/filibertosanudo/mediodia",
     demoUrl: "https://mediodia-beta.vercel.app",
   },
+  quinta: {
+    image: "/projects/quinta.jpg",
+    codeUrl: "https://github.com/filibertosanudo/quinta-tamarindo",
+  },
 };

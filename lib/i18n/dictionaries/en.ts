@@ -100,6 +100,23 @@ const dictionary: Dictionary = {
     },
     {
       index: "05",
+      name: "Quinta Tamarindo — website for event venues",
+      problem:
+        "Anyone planning a wedding or a quinceañera sends several venues the same question: is my date free and how much will it cost? The answer arrives hours later over WhatsApp, as a PDF, and the venue that answers first wins.",
+      decisions:
+        "Next.js 16 with Cache Components; a year of availability with free, on-hold and booked dates; Culiacán's sunset worked out for every date; a floor plan that sets the tables between the garden's trees; accessibility checked with axe.",
+      result:
+        "Visitors see which dates are still free, get a quote on the spot and book a tour over WhatsApp with the date held for three days. The request lands in the owner's panel, which tracks the calendar, clients by stage and installments until the event is paid off.",
+      stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      featured: {
+        slug: "quinta",
+        tagline: "Shown through Quinta Tamarindo, a fictional venue in Culiacán.",
+        imageAlt: "Quinta Tamarindo's home page: the question “What date do you have in mind?” beside a calendar with the free dates lit in yellow, under a string of lights.",
+        tryIt: "Pick a free Saturday, get a quote and book a tour: the date goes on hold in the calendar and your request lands in the venue's panel.",
+      },
+    },
+    {
+      index: "06",
       name: "Point-of-Sale System (Telecom)",
       problem: "Manage inventory, customers, and sales without relying on manual processes.",
       decisions:
@@ -108,7 +125,7 @@ const dictionary: Dictionary = {
       stack: ["PHP", "MySQL", "Bootstrap"],
     },
     {
-      index: "06",
+      index: "07",
       name: "Real Estate Management System",
       problem: "Centralize clients, properties, appointments, and sales without manual scheduling.",
       decisions:
@@ -117,7 +134,7 @@ const dictionary: Dictionary = {
       stack: ["PHP", "HTML", "MySQL"],
     },
     {
-      index: "07",
+      index: "08",
       name: "Custom Curtain Quoting Tool",
       problem: "Manual quotes that were slow and error-prone, with many variables per product.",
       decisions:
@@ -149,6 +166,7 @@ const dictionary: Dictionary = {
         examples: [
           { slug: "marea", name: "Sobremesa" },
           { slug: "voltio", name: "Voltio" },
+          { slug: "quinta", name: "Quinta Tamarindo" },
         ],
       },
       {
@@ -450,6 +468,78 @@ const dictionary: Dictionary = {
         "The share link keeps the bill, rate and panels in the page address; no account or server needed.",
         "Accessibility checked with axe on phone and desktop, panel included; the chart comes with a table for those who can't see it.",
         "In the demo, the panel saves to each visitor's browser: everyone tries their own copy without breaking anyone else's.",
+      ],
+    },
+    quinta: {
+      kicker: "Case study · Events",
+      title: "Quinta Tamarindo, a website that answers whether your date is free",
+      summary:
+        "A calendar of free dates, a quote builder for weddings and quinceañeras, a table plan and a panel with calendar, clients and installments for an event venue. Shown through Quinta Tamarindo, a fictional venue in Culiacán; each client gets its own brand, prices and spaces.",
+      facts: [
+        { label: "For", value: "Event venues, gardens and halls" },
+        { label: "My role", value: "Design, development and calculations" },
+        { label: "Quality", value: "No axe errors on phone and desktop" },
+        { label: "Stack", value: "Next.js 16, React 19, Tailwind CSS 4" },
+      ],
+      sections: [
+        {
+          heading: "The problem",
+          body: [
+            "Anyone looking for a place for their wedding or quinceañera sends five venues the same question: is February 13 free, and how much for 200 guests? The answers come over WhatsApp hours later, the price arrives as a PDF and the date isn't held in the meantime. The venue that answers first wins.",
+          ],
+        },
+        {
+          heading: "The date comes first",
+          body: [
+            "The home page is a year-long calendar with the free dates lit up, like the bulbs on a string of lights. If the date is taken, the site suggests the nearest free ones instead of just saying no.",
+            "For each day it says when the sun sets, the best time for the ceremony and how cool the night will be, and in the hot months it recommends the air-conditioned hall.",
+          ],
+          image: { file: "fecha.jpg", alt: "February calendar with a booked Saturday selected and, on the left, the nearest free dates: Friday the 5th, Sunday the 7th and Saturday the 13th.", caption: "A booked Saturday and the free dates around it." },
+        },
+        {
+          heading: "The price, right away",
+          body: [
+            "The quote comes from the day of the week, the space, the guest count, the package and the extras, tax included and with no charges that show up later. Each kind of event comes with its suggested extras, and the receipt shows the cost per guest, the deposit that holds the date and the deadline to pay it off.",
+          ],
+          image: { file: "cotizacion.jpg", alt: "Quote builder with 200 guests, the garden and the all-inclusive package; on the right the receipt: $243,000 with tax, $1,215 per guest and $72,900 to book.", caption: "A 200-guest wedding in the garden, all inclusive." },
+        },
+        {
+          heading: "How your guests fit",
+          body: [
+            "The garden or hall floor plan, with tables of 10 filling up from the dance floor outward. In the garden they sit under the tamarind trees, with lights strung from tree to tree. The site says how many tables it takes and whether there's room to spare, which is what anyone with 250 guests and a hall for 210 wants to know.",
+          ],
+          image: { file: "plano.jpg", alt: "Top view of the garden: the dance floor in the middle, the stage, the bar, four tamarind trees and 20 round tables around them.", caption: "200 guests: 20 tables, with room for 15 more." },
+        },
+        {
+          heading: "Made for the phone",
+          body: [
+            "The calendar is easy to tap with a thumb, and further down a bar keeps the date, the total and the button to book a tour. The tour is requested over WhatsApp with the quote already written, and the date is held for three days with nothing to pay.",
+          ],
+          image: { file: "celular.jpg", alt: "Quinta Tamarindo on a phone: the home page question and February's calendar with Saturday the 13th lit up.", caption: "The calendar on a phone.", phone: true },
+        },
+        {
+          heading: "What the owner sees",
+          body: [
+            "Every tour booked on the site reaches the panel with the client's quote. Under “Today” the owner sees what was collected this month, what's still owed, what to do today and tomorrow (holds about to expire and overdue balances first) and which Saturdays are still free, to promote them on social media.",
+          ],
+          image: { file: "panel.jpg", alt: "The venue's panel: collected this month, still owed, prospects and Saturdays sold, with today's and tomorrow's tasks.", caption: "The day's summary in the venue's panel." },
+        },
+        {
+          heading: "Deposits and installments",
+          body: [
+            "Events are paid in parts. The panel suggests the 30% deposit and then whatever is left; the first payment books the date and the last one marks the event as paid off on its own. Each payment can be sent as a receipt over WhatsApp, and when a balance is overdue the client shows up in red.",
+          ],
+          image: { file: "pagos.jpg", alt: "A quinceañera's file with an overdue balance: $91,100 paid of $203,600, two payments with a button to send each receipt and a suggested installment of $112,500.", caption: "A quinceañera with an overdue balance." },
+        },
+      ],
+      engineeringTitle: "What's underneath",
+      engineering: [
+        "Culiacán's sunset is computed for each date with solar declination and the equation of time; the suggested ceremony time comes from it.",
+        "The floor plan places tables on a staggered grid that avoids the dance floor, stage, bar and tree trunks, and fills it from the dance floor outward.",
+        "A held date expires on its own after three days; meanwhile the public calendar shows it dashed to other visitors.",
+        "Everything runs on Culiacán's time zone, so “today” and “tomorrow” don't depend on where the server is.",
+        "Accessibility checked with axe on phone and desktop, the panel included; the calendar is a table with each day's status in its button's name.",
+        "In the demo, the panel stores data in each visitor's browser: everyone tries their own copy without breaking anyone else's.",
       ],
     },
   },

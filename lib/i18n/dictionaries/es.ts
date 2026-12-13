@@ -100,6 +100,23 @@ const dictionary: Dictionary = {
     },
     {
       index: "05",
+      name: "Quinta Tamarindo — sitio para quintas y salones de eventos",
+      problem:
+        "Quien organiza una boda o unos XV escribe a varias quintas la misma pregunta: si su fecha está libre y cuánto sale. La respuesta llega horas después por WhatsApp, con un PDF, y gana la quinta que contesta primero.",
+      decisions:
+        "Next.js 16 con Cache Components; un año de disponibilidad con fechas libres, en espera y apartadas; la puesta de sol de Culiacán calculada para cada fecha; un plano que acomoda las mesas entre los árboles del jardín; accesibilidad revisada con axe.",
+      result:
+        "El visitante ve qué fechas quedan libres, cotiza su evento al momento y agenda el recorrido por WhatsApp con la fecha detenida tres días. La solicitud llega al panel del dueño, que lleva el calendario, los clientes por etapa y los abonos hasta liquidar.",
+      stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      featured: {
+        slug: "quinta",
+        tagline: "Se muestra con Quinta Tamarindo, una quinta ficticia de Culiacán.",
+        imageAlt: "Portada de Quinta Tamarindo: la pregunta «¿Qué fecha tienes en mente?» junto a un calendario con las fechas libres encendidas en amarillo, bajo una guirnalda de focos.",
+        tryIt: "Elige un sábado libre, cotiza tu evento y agenda un recorrido: la fecha queda en espera en el calendario y tu solicitud llega al panel de la quinta.",
+      },
+    },
+    {
+      index: "06",
       name: "Sistema de Punto de Venta (Telefonía)",
       problem: "Gestionar inventario, clientes y ventas sin depender de procesos manuales.",
       decisions:
@@ -108,7 +125,7 @@ const dictionary: Dictionary = {
       stack: ["PHP", "MySQL", "Bootstrap"],
     },
     {
-      index: "06",
+      index: "07",
       name: "Sistema de Gestión Inmobiliaria",
       problem: "Centralizar clientes, propiedades, citas y ventas, sin coordinación manual de agenda.",
       decisions:
@@ -117,7 +134,7 @@ const dictionary: Dictionary = {
       stack: ["PHP", "HTML", "MySQL"],
     },
     {
-      index: "07",
+      index: "08",
       name: "Cotizador de Cortinas a Medida",
       problem: "Cotizaciones manuales, lentas y propensas a error, con muchas variables por producto.",
       decisions:
@@ -149,6 +166,7 @@ const dictionary: Dictionary = {
         examples: [
           { slug: "marea", name: "Sobremesa" },
           { slug: "voltio", name: "Voltio" },
+          { slug: "quinta", name: "Quinta Tamarindo" },
         ],
       },
       {
@@ -451,6 +469,78 @@ const dictionary: Dictionary = {
         "La posición del sol (declinación y ecuación del tiempo) decide la separación entre filas y los lugares que sombrea el tinaco en invierno.",
         "El enlace para compartir guarda el recibo, la tarifa y los paneles en la dirección de la página; no hace falta cuenta ni servidor.",
         "Accesibilidad revisada con axe en celular y escritorio, incluido el panel; la gráfica trae su tabla para quien no la ve.",
+        "En la demo, el panel guarda en el navegador de cada visitante: cada quien prueba su propia copia sin romper la de nadie.",
+      ],
+    },
+    quinta: {
+      kicker: "Caso de estudio · Eventos",
+      title: "Quinta Tamarindo, un sitio que contesta si tu fecha está libre",
+      summary:
+        "Calendario de fechas libres, cotizador de bodas y XV años, plano de mesas y un panel con calendario, clientes y abonos para una quinta de eventos. Se muestra con Quinta Tamarindo, una quinta ficticia de Culiacán; cada cliente recibe su marca, sus precios y sus espacios.",
+      facts: [
+        { label: "Para", value: "Quintas, jardines y salones de eventos" },
+        { label: "Mi rol", value: "Diseño, desarrollo y cálculos" },
+        { label: "Calidad", value: "Sin errores de axe en celular y escritorio" },
+        { label: "Stack", value: "Next.js 16, React 19, Tailwind CSS 4" },
+      ],
+      sections: [
+        {
+          heading: "El problema",
+          body: [
+            "Quien busca dónde hacer su boda o unos XV escribe a cinco quintas la misma pregunta: ¿tienen libre el 13 de febrero y cuánto sale para 200? Las respuestas llegan por WhatsApp horas después, el precio viene en un PDF y la fecha no se detiene mientras tanto. Gana la quinta que contesta primero.",
+          ],
+        },
+        {
+          heading: "La fecha primero",
+          body: [
+            "El inicio es un calendario de un año con las fechas libres encendidas, como los focos de una guirnalda. Si la fecha ya está ocupada, el sitio propone las libres más cercanas en lugar de solo decir que no.",
+            "Para cada día dice a qué hora se mete el sol, a qué hora conviene la ceremonia y qué tan fresca será la noche, y en los meses de calor recomienda el salón con clima.",
+          ],
+          image: { file: "fecha.jpg", alt: "Calendario de febrero con un sábado ocupado elegido y, a la izquierda, las fechas libres más cercanas: viernes 5, domingo 7 y sábado 13.", caption: "Un sábado ocupado y las fechas libres de alrededor." },
+        },
+        {
+          heading: "El precio al momento",
+          body: [
+            "La cotización sale del día de la semana, el espacio, los invitados, el paquete y los extras, con IVA y sin cargos que aparezcan después. Cada tipo de evento trae sus extras sugeridos, y el recibo dice cuánto es por invitado, con cuánto se aparta la fecha y hasta cuándo se liquida.",
+          ],
+          image: { file: "cotizacion.jpg", alt: "Cotizador con 200 invitados, el jardín y el paquete todo incluido; a la derecha el recibo: $243,000 con IVA, $1,215 por invitado y $72,900 para apartar.", caption: "Una boda de 200 invitados en el jardín, todo incluido." },
+        },
+        {
+          heading: "Así se acomodan tus invitados",
+          body: [
+            "El plano del jardín o del salón con las mesas de 10 llenándose desde la pista hacia afuera. En el jardín quedan bajo los tamarindos, con las guirnaldas de árbol a árbol. El sitio dice cuántas mesas son y si sobra o falta lugar, que es la duda de cualquiera con 250 invitados y un salón para 210.",
+          ],
+          image: { file: "plano.jpg", alt: "Plano del jardín visto desde arriba: la pista al centro, el escenario, la barra, cuatro tamarindos y 20 mesas redondas alrededor.", caption: "200 invitados: 20 mesas, y caben 15 más." },
+        },
+        {
+          heading: "Hecho para el celular",
+          body: [
+            "El calendario se toca con el pulgar, y al bajar queda una barra con la fecha, el total y el botón para agendar el recorrido. El recorrido se pide por WhatsApp con la cotización ya escrita, y la fecha queda en espera tres días sin pagar nada.",
+          ],
+          image: { file: "celular.jpg", alt: "Quinta Tamarindo en el celular: la pregunta del inicio y el calendario de febrero con el sábado 13 encendido.", caption: "El calendario en el celular.", phone: true },
+        },
+        {
+          heading: "Lo que ve el dueño",
+          body: [
+            "Cada recorrido agendado llega al panel con la cotización del cliente. En «Hoy» el dueño ve lo cobrado en el mes, lo que falta por cobrar, lo que toca hacer hoy y mañana (las esperas por vencer y los saldos vencidos, primero) y qué sábados siguen libres, para moverlos en redes.",
+          ],
+          image: { file: "panel.jpg", alt: "Panel de la quinta: cobrado este mes, por cobrar, prospectos y sábados vendidos, con los pendientes de hoy y mañana.", caption: "El resumen del día en el panel de la quinta." },
+        },
+        {
+          heading: "Apartados y abonos",
+          body: [
+            "Un evento se paga en partes. El panel sugiere el apartado del 30 % y después lo que falta; con el primer pago la fecha queda apartada y con el último el evento pasa solo a liquidado. Cada pago se manda como recibo por WhatsApp, y si un saldo se vence el cliente aparece en rojo.",
+          ],
+          image: { file: "pagos.jpg", alt: "Ficha de unos XV años con el saldo vencido: pagado $91,100 de $203,600, dos pagos con su botón para mandar el recibo y el abono sugerido de $112,500.", caption: "Unos XV con el saldo vencido." },
+        },
+      ],
+      engineeringTitle: "Lo que hay debajo",
+      engineering: [
+        "La puesta de sol de Culiacán se calcula para cada fecha con la declinación solar y la ecuación del tiempo; de ahí sale la hora sugerida de la ceremonia.",
+        "El plano acomoda las mesas en una cuadrícula escalonada que esquiva la pista, el escenario, la barra y los troncos de los árboles, y las llena de la pista hacia afuera.",
+        "La fecha en espera vence sola a los tres días: mientras tanto, el calendario público la muestra punteada a los demás visitantes.",
+        "Todo se calcula con la zona horaria de Culiacán, para que «hoy» y «mañana» no cambien según dónde esté el servidor.",
+        "Accesibilidad revisada con axe en celular y escritorio, incluido el panel; el calendario es una tabla con el estado de cada día en el nombre de su botón.",
         "En la demo, el panel guarda en el navegador de cada visitante: cada quien prueba su propia copia sin romper la de nadie.",
       ],
     },
