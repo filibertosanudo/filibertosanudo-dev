@@ -25,4 +25,8 @@ export const projectLinks: Record<string, ProjectLinks> = {
     codeUrl: "https://github.com/filibertosanudo/inmobilaria",
     demoUrl: "https://inmobilaria-six.vercel.app",
   },
+  mediodia: {
+    image: "/projects/mediodia.jpg",
+    codeUrl: "https://github.com/filibertosanudo/mediodia",
+  },
 };

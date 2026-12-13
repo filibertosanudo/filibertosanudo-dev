@@ -83,6 +83,23 @@ const dictionary: Dictionary = {
     },
     {
       index: "04",
+      name: "Mediodía — website for solar panel installers",
+      problem:
+        "Anyone thinking about solar panels wants to know one thing: how much they'll save and how long until the panels pay for themselves. Most solar websites answer with “get a free quote” and a form, and the answer comes days later.",
+      decisions:
+        "Next.js 16 with Cache Components; CFE's 1F and DAC rates with their summer and winter tiers, and net metering simulated month by month; panel layout on the roof worked out from the sun's real shadow in Hermosillo; accessibility checked with axe.",
+      result:
+        "Visitors type what they paid for electricity and instantly see how many panels they need, what they cost and how many years until they pay off. They book the site visit over WhatsApp and the request lands in the installer's panel, which tracks it until CFE swaps the meter.",
+      stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      featured: {
+        slug: "mediodia",
+        tagline: "Shown through Mediodía, a fictional installer in Hermosillo.",
+        imageAlt: "Mediodía's home page: the question “How much did you pay for electricity in July and August?” with $8,400 written large beside a year of bills, today and with panels.",
+        tryIt: "Type what you paid for electricity in summer, change the number of panels and book a visit: your request shows up in the installer's panel.",
+      },
+    },
+    {
+      index: "05",
       name: "Point-of-Sale System (Telecom)",
       problem: "Manage inventory, customers, and sales without relying on manual processes.",
       decisions:
@@ -91,7 +108,7 @@ const dictionary: Dictionary = {
       stack: ["PHP", "MySQL", "Bootstrap"],
     },
     {
-      index: "05",
+      index: "06",
       name: "Real Estate Management System",
       problem: "Centralize clients, properties, appointments, and sales without manual scheduling.",
       decisions:
@@ -100,7 +117,7 @@ const dictionary: Dictionary = {
       stack: ["PHP", "HTML", "MySQL"],
     },
     {
-      index: "06",
+      index: "07",
       name: "Custom Curtain Quoting Tool",
       problem: "Manual quotes that were slow and error-prone, with many variables per product.",
       decisions:
@@ -122,6 +139,7 @@ const dictionary: Dictionary = {
         body: "For real estate agencies, restaurants, clinics and local businesses. Fast on phones, easy to find on Google, and every inquiry reaching your WhatsApp or your dashboard with a name and a phone number.",
         examples: [
           { slug: "lindero", name: "Lindero" },
+          { slug: "mediodia", name: "Mediodía" },
           { slug: "marea", name: "Marea" },
         ],
       },
@@ -360,6 +378,78 @@ const dictionary: Dictionary = {
         "The photo moves from card to listing with React 19 View Transitions, with no motion for anyone who asks their system for less.",
         "Accessibility checked with axe on phone and desktop on every page, the panel included.",
         "In the demo, the panel stores data in each visitor's browser: everyone tries their own copy without breaking anyone else's.",
+      ],
+    },
+    mediodia: {
+      kicker: "Case study · Solar energy",
+      title: "Mediodía, a website that tells every visitor how much they'll save",
+      summary:
+        "Savings calculator, a proposal with financing, panel layout on the roof and a follow-up panel for a solar installer. Shown through Mediodía, a fictional installer in Hermosillo; each client gets its own brand, prices and city.",
+      facts: [
+        { label: "For", value: "Solar panel installers" },
+        { label: "My role", value: "Design, development and calculations" },
+        { label: "Quality", value: "No axe errors on phone and desktop" },
+        { label: "Stack", value: "Next.js 16, React 19, Tailwind CSS 4" },
+      ],
+      sections: [
+        {
+          heading: "The problem",
+          body: [
+            "Solar websites look alike: a photo of a roof, “save up to 95%” and a “get a free quote” button. Visitors want to know what it means for them, and to find out they have to leave their details and wait. Most leave first.",
+          ],
+        },
+        {
+          heading: "It starts with the bill",
+          body: [
+            "The site's first question is the one installers ask everyone: how much did you pay for electricity in July and August? From that number the year's consumption is rebuilt with CFE's rates and the answer comes right away: how many panels, what the bill would be and how many years until they pay off.",
+          ],
+          image: { file: "respuesta.jpg", alt: "Mediodía's answer: “With 16 panels that bill would be $40”, beside a year of bills, today and with panels.", caption: "An $8,400 bill: 16 panels and a $40 bill." },
+        },
+        {
+          heading: "A proposal you can adjust",
+          body: [
+            "The number of panels changes with a slider and everything updates: price, savings, years to pay off and the chart of savings against what the panels cost. Below are monthly payments over 12 to 60 months, with what comes out of pocket while the loan is paid.",
+            "Since one person rarely decides alone, the calculation is shared over WhatsApp: the link opens the page with the same bill and the same panels.",
+          ],
+          image: { file: "propuesta.jpg", alt: "A 16-panel proposal: $192,900 installed, paid off in 5 years, and a chart of cumulative savings against the price.", caption: "The proposal, with the 25-year savings chart." },
+        },
+        {
+          heading: "How they'd sit on your roof",
+          body: [
+            "The flat roof seen from above, with the panels laid out facing south. The gap between rows comes from the December sun's shadow, and the spots the water tank shades in winter are left empty. Size, façade orientation, season and time of day can all be changed.",
+          ],
+          image: { file: "techo.jpg", alt: "A 10 by 15 meter roof seen from above with rows of panels, the water tank's shadow and controls for size, orientation and time.", caption: "December shadows at 10 in the morning." },
+        },
+        {
+          heading: "Built for phones",
+          body: [
+            "The bill amount is typed in large digits and the answer appears right below. Further down, a sticky bar carries the proposal and the button to book the site visit, which goes out over WhatsApp with the calculation already written.",
+          ],
+          image: { file: "celular.jpg", alt: "Mediodía on a phone: the bill question, $8,400 and the answer of 16 panels.", caption: "The calculator on a phone.", phone: true },
+        },
+        {
+          heading: "What the installer sees",
+          body: [
+            "Every booked visit arrives in the panel with the bill, panels and price the customer saw. The installer moves it through stages: site visit, proposal, contract, installation, CFE paperwork and generating. “Today” shows what's due and the proposals that have gone days without an answer.",
+          ],
+          image: { file: "panel.jpg", alt: "Installer's panel: visits, proposals to close, sales in the last 30 days and today's tasks.", caption: "The day's summary in the installer's panel." },
+        },
+        {
+          heading: "CFE paperwork, in plain sight",
+          body: [
+            "After installation comes what frustrates customers most: CFE receiving the application, inspecting and swapping the meter. Each step is marked with its date, and if one goes more than 15 days without progress, the panel says it's time to call. One tap sends the customer an update over WhatsApp.",
+          ],
+          image: { file: "cfe.jpg", alt: "A customer's detail with the CFE process: application filed, inspection done and two-way meter pending.", caption: "A CFE process, step by step." },
+        },
+      ],
+      engineeringTitle: "Under the hood",
+      engineering: [
+        "CFE's 1F and DAC rates with their summer and winter tiers, VAT and the minimum charge; consumption is recovered from the bill by inverting the calculation with bisection.",
+        "Net metering is simulated month by month with Hermosillo's solar output: spring surplus is banked for summer, the way CFE counts it.",
+        "The sun's position (declination and equation of time) sets the gap between rows and the spots the water tank shades in winter.",
+        "The share link keeps the bill, rate and panels in the page address; no account or server needed.",
+        "Accessibility checked with axe on phone and desktop, panel included; the chart comes with a table for those who can't see it.",
+        "In the demo, the panel saves to each visitor's browser: everyone tries their own copy without breaking anyone else's.",
       ],
     },
   },

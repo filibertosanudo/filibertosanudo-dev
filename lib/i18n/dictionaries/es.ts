@@ -83,6 +83,23 @@ const dictionary: Dictionary = {
     },
     {
       index: "04",
+      name: "Mediodía — sitio para instaladores de paneles solares",
+      problem:
+        "Quien piensa en paneles solares quiere saber una cosa: cuánto va a ahorrar y en cuánto tiempo se pagan. Casi todos los sitios del ramo responden con «cotiza gratis» y un formulario, y la respuesta llega días después.",
+      decisions:
+        "Next.js 16 con Cache Components; la tarifa 1F y DAC de CFE con sus escalones de verano e invierno, y la medición neta simulada mes por mes; el acomodo de los paneles en la losa calculado con la sombra real del sol en Hermosillo; accesibilidad revisada con axe.",
+      result:
+        "El visitante escribe lo que pagó de luz y en el momento ve cuántos paneles necesita, cuánto cuestan y en cuántos años se pagan. Agenda la visita técnica por WhatsApp y la solicitud llega al panel del instalador, que la sigue hasta que CFE cambia el medidor.",
+      stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      featured: {
+        slug: "mediodia",
+        tagline: "Se muestra con Mediodía, un instalador ficticio de Hermosillo.",
+        imageAlt: "Portada de Mediodía: la pregunta «¿Cuánto pagaste de luz en julio y agosto?» con $8,400 escritos en grande y los recibos de un año, hoy y con paneles.",
+        tryIt: "Escribe lo que pagaste de luz en verano, mueve la cantidad de paneles y agenda una visita: tu solicitud aparece en el panel del instalador.",
+      },
+    },
+    {
+      index: "05",
       name: "Sistema de Punto de Venta (Telefonía)",
       problem: "Gestionar inventario, clientes y ventas sin depender de procesos manuales.",
       decisions:
@@ -91,7 +108,7 @@ const dictionary: Dictionary = {
       stack: ["PHP", "MySQL", "Bootstrap"],
     },
     {
-      index: "05",
+      index: "06",
       name: "Sistema de Gestión Inmobiliaria",
       problem: "Centralizar clientes, propiedades, citas y ventas, sin coordinación manual de agenda.",
       decisions:
@@ -100,7 +117,7 @@ const dictionary: Dictionary = {
       stack: ["PHP", "HTML", "MySQL"],
     },
     {
-      index: "06",
+      index: "07",
       name: "Cotizador de Cortinas a Medida",
       problem: "Cotizaciones manuales, lentas y propensas a error, con muchas variables por producto.",
       decisions:
@@ -122,6 +139,7 @@ const dictionary: Dictionary = {
         body: "Para inmobiliarias, restaurantes, consultorios y negocios locales. Rápido en el celular, fácil de encontrar en Google y con cada contacto llegando a tu WhatsApp o a tu panel, con nombre y teléfono.",
         examples: [
           { slug: "lindero", name: "Lindero" },
+          { slug: "mediodia", name: "Mediodía" },
           { slug: "marea", name: "Marea" },
         ],
       },
@@ -361,6 +379,78 @@ const dictionary: Dictionary = {
         "Agrupación de precios en el mapa hecha a la medida: junta las etiquetas que se enciman en pantalla, no por distancia, así nunca se tapa un precio.",
         "La foto pasa de la tarjeta a la ficha con View Transitions de React 19, sin movimiento para quien lo pide en su sistema.",
         "Accesibilidad revisada con axe en celular y escritorio en cada página, incluido el panel.",
+        "En la demo, el panel guarda en el navegador de cada visitante: cada quien prueba su propia copia sin romper la de nadie.",
+      ],
+    },
+    mediodia: {
+      kicker: "Caso de estudio · Energía solar",
+      title: "Mediodía, un sitio que le dice a cada visitante cuánto va a ahorrar",
+      summary:
+        "Calculadora de ahorro, propuesta con financiamiento, acomodo de los paneles en el techo y panel de seguimiento para un instalador de paneles solares. Se muestra con Mediodía, un instalador ficticio de Hermosillo; cada cliente recibe su marca, sus precios y su ciudad.",
+      facts: [
+        { label: "Para", value: "Instaladores de paneles solares" },
+        { label: "Mi rol", value: "Diseño, desarrollo y cálculos" },
+        { label: "Calidad", value: "Sin errores de axe en celular y escritorio" },
+        { label: "Stack", value: "Next.js 16, React 19, Tailwind CSS 4" },
+      ],
+      sections: [
+        {
+          heading: "El problema",
+          body: [
+            "Los sitios de paneles solares se parecen: una foto de un techo, «ahorra hasta 95 %» y un botón de «cotiza gratis». Quien llega quiere saber cuánto le toca a él, y para saberlo tiene que dejar sus datos y esperar. La mayoría se va antes.",
+          ],
+        },
+        {
+          heading: "Empieza por el recibo",
+          body: [
+            "La primera pregunta del sitio es la que el instalador le hace a todos: cuánto pagaste de luz en julio y agosto. Con ese número se reconstruye el consumo del año con la tarifa de CFE y se responde al momento: cuántos paneles, cuánto quedaría el recibo y en cuántos años se pagan.",
+          ],
+          image: { file: "respuesta.jpg", alt: "La respuesta de Mediodía: «Con 16 paneles ese recibo sería de $40», junto a los recibos de un año, hoy y con paneles.", caption: "Con $8,400 de recibo: 16 paneles y un recibo de $40." },
+        },
+        {
+          heading: "Una propuesta que se puede mover",
+          body: [
+            "La cantidad de paneles se ajusta con el dedo y todo se recalcula: precio, ahorro, años para pagarse y la gráfica de lo ahorrado contra lo que costaron. Abajo vienen las mensualidades a 12, 24, 36, 48 o 60 meses, con lo que se pone de la bolsa mientras se paga el crédito.",
+            "Como casi nunca decide una sola persona, el cálculo se manda por WhatsApp: el enlace abre la página con el mismo recibo y los mismos paneles.",
+          ],
+          image: { file: "propuesta.jpg", alt: "Propuesta de 16 paneles: $192,900 instalados, se pagan en 5 años y una gráfica del ahorro acumulado contra el precio.", caption: "La propuesta, con la gráfica de ahorro a 25 años." },
+        },
+        {
+          heading: "Así quedarían en tu techo",
+          body: [
+            "La losa vista desde arriba con los paneles acomodados mirando al sur. La separación entre filas sale de la sombra del sol en diciembre, y los lugares que el tinaco tapa en invierno se dejan libres. Se cambian las medidas, la orientación de la fachada, la época del año y la hora.",
+          ],
+          image: { file: "techo.jpg", alt: "Losa de 10 por 15 metros vista desde arriba con filas de paneles, la sombra del tinaco y controles de medidas, orientación y hora.", caption: "Las sombras de diciembre a las 10 de la mañana." },
+        },
+        {
+          heading: "Hecho para el celular",
+          body: [
+            "El número del recibo se escribe en grande y la respuesta aparece debajo sin cambiar de página. Al bajar, una barra fija lleva la propuesta y el botón para agendar la visita técnica, que se manda por WhatsApp con el cálculo ya escrito.",
+          ],
+          image: { file: "celular.jpg", alt: "Mediodía en el celular: la pregunta del recibo, $8,400 y la respuesta de 16 paneles.", caption: "La calculadora en el celular.", phone: true },
+        },
+        {
+          heading: "Lo que ve el instalador",
+          body: [
+            "Cada visita agendada llega al panel con el recibo, los paneles y el precio que el cliente vio. El instalador la mueve por etapas: visita técnica, propuesta, contrato, instalación, trámite con CFE y generando. En «Hoy» ve lo que toca hacer y las propuestas que llevan días sin respuesta.",
+          ],
+          image: { file: "panel.jpg", alt: "Panel del instalador: visitas, propuestas por cerrar, lo vendido en 30 días y los pendientes de hoy.", caption: "El resumen del día en el panel del instalador." },
+        },
+        {
+          heading: "El trámite con CFE, a la vista",
+          body: [
+            "Después de instalar falta lo que más desespera al cliente: que CFE reciba la solicitud, inspeccione y cambie el medidor. Cada paso se marca con su fecha, y si un trámite lleva más de 15 días sin avance, el panel avisa que toca llamar. Con un toque se le manda al cliente por WhatsApp cómo va.",
+          ],
+          image: { file: "cfe.jpg", alt: "Detalle de una clienta con el trámite de CFE: solicitud ingresada, inspección hecha y medidor bidireccional pendiente.", caption: "Un trámite con CFE paso por paso." },
+        },
+      ],
+      engineeringTitle: "Lo que hay debajo",
+      engineering: [
+        "La tarifa 1F y la DAC de CFE con sus escalones de verano e invierno, el IVA y el mínimo; el consumo se obtiene del recibo invirtiendo el cálculo por bisección.",
+        "La medición neta se simula mes por mes con la generación de Hermosillo: lo que sobra en primavera se guarda para el verano, como lo cuenta CFE.",
+        "La posición del sol (declinación y ecuación del tiempo) decide la separación entre filas y los lugares que sombrea el tinaco en invierno.",
+        "El enlace para compartir guarda el recibo, la tarifa y los paneles en la dirección de la página; no hace falta cuenta ni servidor.",
+        "Accesibilidad revisada con axe en celular y escritorio, incluido el panel; la gráfica trae su tabla para quien no la ve.",
         "En la demo, el panel guarda en el navegador de cada visitante: cada quien prueba su propia copia sin romper la de nadie.",
       ],
     },
