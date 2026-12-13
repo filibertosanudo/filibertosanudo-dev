@@ -74,7 +74,7 @@ const dictionary: Dictionary = {
       decisions:
         "Next.js 16 with Cache Components: the whole inventory is prerendered and loads instantly; sun exposure comes from the sun's real position for each façade; custom price clustering on the map; page transitions with View Transitions; accessibility checked with axe.",
       result:
-        "A one-sentence search, listings that answer what buyers ask, a “how much can I afford?” tool that shows the homes within reach of a mortgage, a home-value estimator for sellers and an agents' panel where every visit booked on the site arrives as a lead.",
+        "A one-sentence search, listings that answer what buyers ask, a “how much can I afford?” tool that shows the homes within reach of a mortgage, the monthly cost of living in each home, a single-trip tour of every saved home, a home-value estimator for sellers and an agents' panel where every booked visit arrives as a lead and each listing shows who is looking for something like it.",
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Leaflet"],
       featured: {
         slug: "lindero",
@@ -92,7 +92,7 @@ const dictionary: Dictionary = {
       decisions:
         "Next.js 16 with Cache Components; CFE's 1F and DAC rates with their summer and winter tiers, and net metering simulated month by month; panel layout on the roof worked out from the sun's real shadow in Hermosillo; accessibility checked with axe.",
       result:
-        "Visitors type what they paid for electricity and instantly see how many panels they need, what they cost and how many years until they pay off. They book the site visit over WhatsApp and the request lands in the installer's panel, which tracks it until CFE swaps the meter. Customers get a link to follow their installation without having to ask.",
+        "Visitors type what they paid for electricity and instantly see how many panels they need, what they cost and how many years until they pay off. They book the site visit over WhatsApp and the request lands in the installer's panel, which tracks it until CFE swaps the meter. Customers get a link to follow their installation without having to ask, compare their first bill with the estimate and refer the installer with their own link.",
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
       featured: {
         slug: "mediodia",
@@ -110,7 +110,7 @@ const dictionary: Dictionary = {
       decisions:
         "Next.js 16 with Cache Components; a year of availability with free, on-hold and booked dates; Culiacán's sunset worked out for every date; a floor plan that sets the tables between the garden's trees; accessibility checked with axe.",
       result:
-        "Visitors see which dates are still free, get a quote on the spot and book a tour over WhatsApp with the date held for three days. The request lands in the owner's panel, which tracks the calendar, clients by stage and installments until the event is paid off. If a date is taken, the visitor joins a waitlist, and the quote can be shared over WhatsApp with whoever decides.",
+        "Visitors see which dates are still free, get a quote on the spot and book a tour over WhatsApp with the date held for three days. The request lands in the owner's panel, which tracks the calendar, clients by stage and installments until the event is paid off. If a date is taken, the visitor joins a waitlist; the quote can be shared over WhatsApp with whoever decides and shows the total as monthly installments, which the panel collects and flags when they run late.",
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
       featured: {
         slug: "quinta",
