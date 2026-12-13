@@ -74,7 +74,7 @@ const dictionary: Dictionary = {
       decisions:
         "Next.js 16 con Cache Components: todo el inventario se prerenderiza y carga al instante; el asoleamiento sale de la posición real del sol para cada fachada; mapa con agrupación de precios hecha a la medida; transiciones entre páginas con View Transitions; accesibilidad revisada con axe.",
       result:
-        "Buscador en una frase, fichas que responden lo que el comprador pregunta, valuador para quien vende y un panel de asesores donde cada visita agendada en el sitio llega como prospecto.",
+        "Buscador en una frase, fichas que responden lo que el comprador pregunta, un «¿hasta cuánto te alcanza?» que enseña las casas que entran en su crédito, valuador para quien vende y un panel de asesores donde cada visita agendada en el sitio llega como prospecto.",
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Leaflet"],
       featured: {
         slug: "lindero",
@@ -92,7 +92,7 @@ const dictionary: Dictionary = {
       decisions:
         "Next.js 16 con Cache Components; la tarifa 1F y DAC de CFE con sus escalones de verano e invierno, y la medición neta simulada mes por mes; el acomodo de los paneles en la losa calculado con la sombra real del sol en Hermosillo; accesibilidad revisada con axe.",
       result:
-        "El visitante escribe lo que pagó de luz y en el momento ve cuántos paneles necesita, cuánto cuestan y en cuántos años se pagan. Agenda la visita técnica por WhatsApp y la solicitud llega al panel del instalador, que la sigue hasta que CFE cambia el medidor.",
+        "El visitante escribe lo que pagó de luz y en el momento ve cuántos paneles necesita, cuánto cuestan y en cuántos años se pagan. Agenda la visita técnica por WhatsApp y la solicitud llega al panel del instalador, que la sigue hasta que CFE cambia el medidor. El cliente recibe un enlace para ver en qué va su instalación sin tener que preguntar.",
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
       featured: {
         slug: "mediodia",
@@ -110,7 +110,7 @@ const dictionary: Dictionary = {
       decisions:
         "Next.js 16 con Cache Components; un año de disponibilidad con fechas libres, en espera y apartadas; la puesta de sol de Culiacán calculada para cada fecha; un plano que acomoda las mesas entre los árboles del jardín; accesibilidad revisada con axe.",
       result:
-        "El visitante ve qué fechas quedan libres, cotiza su evento al momento y agenda el recorrido por WhatsApp con la fecha detenida tres días. La solicitud llega al panel del dueño, que lleva el calendario, los clientes por etapa y los abonos hasta liquidar.",
+        "El visitante ve qué fechas quedan libres, cotiza su evento al momento y agenda el recorrido por WhatsApp con la fecha detenida tres días. La solicitud llega al panel del dueño, que lleva el calendario, los clientes por etapa y los abonos hasta liquidar. Si la fecha ya está tomada, el cliente queda en lista de espera; y la cotización se comparte por WhatsApp con quien decide.",
       stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
       featured: {
         slug: "quinta",
