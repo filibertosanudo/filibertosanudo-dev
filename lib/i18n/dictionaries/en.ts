@@ -594,7 +594,7 @@ const dictionary: Dictionary = {
     eyebrow: "06 · Contact",
     heading: "Shall we work together",
     headingMark: "?",
-    subtitle: "Tell me about your project or open role — I usually reply within 24 hours.",
+    subtitle: "Tell me about your project — I usually reply within 24 hours.",
     form: {
       nameLabel: "Name",
       namePlaceholder: "Your name",
@@ -608,7 +608,7 @@ const dictionary: Dictionary = {
       whatsappWithNeed: "Hi Filiberto, I saw your portfolio. I'm writing about: {need}.",
       emailDivider: "Or leave your email and I'll get back to you",
       needLabel: "What do you need?",
-      needs: ["A website", "A system", "Fix my website", "A job opening", "Something else"],
+      needs: ["A website", "A system", "Fix my website", "Something else"],
       submitLabel: "Send message",
       sendingLabel: "Sending…",
       successMessage: "Thanks! Your message was sent — I'll get back to you soon.",

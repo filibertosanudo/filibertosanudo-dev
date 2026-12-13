@@ -597,7 +597,7 @@ const dictionary: Dictionary = {
     heading: "¿Trabajamos juntos",
     headingMark: "?",
     subtitle:
-      "Cuéntame sobre tu proyecto o vacante — normalmente respondo en menos de 24 horas.",
+      "Cuéntame sobre tu proyecto — normalmente respondo en menos de 24 horas.",
     form: {
       nameLabel: "Nombre",
       namePlaceholder: "Tu nombre",
@@ -606,7 +606,7 @@ const dictionary: Dictionary = {
       messageLabel: "Mensaje",
       messagePlaceholder: "Cuéntame de tu negocio y qué te gustaría lograr…",
       needLabel: "¿Qué necesitas?",
-      needs: ["Un sitio web", "Un sistema", "Mejorar mi sitio", "Una vacante", "Otra cosa"],
+      needs: ["Un sitio web", "Un sistema", "Mejorar mi sitio", "Otra cosa"],
       whatsappLabel: "Escríbeme por WhatsApp",
       whatsappNote: "Al {phone}. Por ahí respondo más rápido.",
       whatsappGreeting: "Hola Filiberto, vi tu portafolio y me gustaría platicar de un proyecto.",
