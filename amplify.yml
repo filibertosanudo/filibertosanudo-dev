@@ -1,0 +1,22 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        # Next.js 16 requires Node.js >= 20.9
+        - nvm use 22
+        - npm ci
+    build:
+      commands:
+        # Amplify SSR does not expose console env vars to the server runtime;
+        # write the ones the API routes need into .env.production at build time.
+        - env | grep -e RESEND_API_KEY -e CONTACT_EMAIL >> .env.production
+        - npm run build
+  artifacts:
+    baseDirectory: .next
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - .next/cache/**/*
+      - node_modules/**/*
