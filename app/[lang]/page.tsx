@@ -6,6 +6,7 @@ import Experience from "@/components/Experience";
 import FloatingCta from "@/components/FloatingCta";
 import Hero from "@/components/Hero";
 import Projects from "@/components/Projects";
+import { siteUrl } from "@/lib/site";
 import Services from "@/components/Services";
 import { getDictionary, hasLocale } from "@/lib/i18n/dictionary";
 import { profile } from "@/lib/profile";
@@ -25,7 +26,7 @@ export default async function Home({
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     name: profile.name,
-    url: `https://${profile.handle}/${lang}`,
+    url: `${siteUrl}/${lang}`,
     description: dict.meta.description,
     areaServed: "Latin America",
     telephone: `+${profile.whatsapp}`,

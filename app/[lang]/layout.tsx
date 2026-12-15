@@ -4,8 +4,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "../globals.css";
 import { locales } from "@/lib/i18n/config";
 import { getDictionary, hasLocale } from "@/lib/i18n/dictionary";
-
-const siteUrl = "https://filibertosanudo.dev";
+import { siteUrl } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",

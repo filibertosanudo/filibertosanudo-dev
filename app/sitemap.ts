@@ -1,8 +1,7 @@
 import type { MetadataRoute } from "next";
 import { locales } from "@/lib/i18n/config";
 import { projectLinks } from "@/lib/projects";
-
-const siteUrl = "https://filibertosanudo.dev";
+import { siteUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = ["", ...Object.keys(projectLinks).map((slug) => `/proyectos/${slug}`)];
